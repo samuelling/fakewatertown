@@ -271,6 +271,57 @@ mark.hit{background:var(--butter-t);box-shadow:0 0 0 3px var(--butter-t);border-
 .inv td:first-child{width:50%}
 .inv a{font-weight:600}
 .flash{animation:flash 1.8s ease-out}
+/* ===== Levels 3 and 4 ===== */
+.lvl{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border-radius:999px;padding:3px 10px 3px 4px;font-size:.8rem;margin-right:8px}
+.lvl i{display:inline-flex;gap:3px}
+.lvl i b{width:14px;height:6px;border-radius:3px;background:rgba(255,255,255,.25)}
+.lvl i b.on{background:var(--butter)}
+.notice .right{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.topic-hero.slim{padding:26px 0 28px}
+.topic-hero.slim h1{font-size:clamp(1.8rem,3.6vw,2.6rem);margin:12px 0 8px}
+.crumb{flex-wrap:wrap}
+.sec-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;margin-top:26px;align-items:start}
+@media (max-width:900px){.sec-layout{grid-template-columns:1fr}}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:640px){.rows{grid-template-columns:1fr}}
+.rows a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 18px 17px 20px;background:#fff;border-radius:18px;box-shadow:0 0 0 1px var(--rule);text-decoration:none;color:var(--ink);font-weight:600;transition:box-shadow .2s,transform .2s;min-height:68px}
+.rows a:hover{box-shadow:0 0 0 2px var(--c);transform:translateY(-1px)}
+.rows a small{display:block;font-weight:500;color:var(--d);font-size:.78rem;margin-top:3px}
+.rows svg,.side svg.chev{width:18px;height:18px;flex-shrink:0;stroke:var(--d);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.rows .top a{background:var(--t);box-shadow:none}
+.side-card{background:var(--t);border-radius:22px;padding:18px 20px;margin-bottom:16px}
+.side-card.plain{background:var(--wash)}
+.side-card h3{font-size:.98rem;margin-bottom:8px}
+.side-card li a{display:block;padding:5px 0;color:var(--ink);text-decoration:none;font-size:.93rem}
+.side-card li a:hover{color:var(--link);text-decoration:underline}
+.side-card li a[aria-current]{font-weight:700;color:var(--d)}
+.side-card p{margin:0 0 6px;font-size:.92rem;color:var(--ink-2)}
+.side-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.9rem}
+.side-card dt{color:var(--ink-3)}.side-card dd{margin:0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--d);color:#fff;border-radius:999px;padding:11px 20px;font-weight:650;text-decoration:none;font-size:.95rem}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--rule)}
+.btn:hover{filter:brightness(1.08)}
+.doc{font-size:1.02rem;line-height:1.65;max-width:70ch}
+.doc h2{font-size:1.4rem;margin:34px 0 8px}
+.doc ul{list-style:disc;padding-left:22px;margin:0}
+.doc li{margin:5px 0}
+.doc li::marker{color:var(--c)}
+.glance{background:var(--t);border-radius:22px;padding:20px 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px 22px}
+.glance b{display:block;font-size:.78rem;color:var(--d);font-weight:700;margin-bottom:2px}
+.glance span{font-size:.95rem;line-height:1.4;display:block}
+.status-banner{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:12px 16px;margin-top:18px;box-shadow:0 0 0 1px var(--rule);font-size:.93rem;max-width:640px}
+.status-banner i{width:10px;height:10px;border-radius:50%;background:var(--butter);box-shadow:0 0 0 4px var(--butter-t);flex-shrink:0}
+.source{font-size:.82rem;color:var(--ink-3);margin-top:34px;padding-top:14px;border-top:1px solid var(--rule)}
+.template-note{background:var(--butter-t);border-radius:18px;padding:16px 20px;font-size:.94rem;margin-bottom:22px}
+.template-note a{font-weight:600}
+.sk-h{height:20px;width:38%;border-radius:8px;background:#E8EBF3;margin:30px 0 14px}
+.sk{height:11px;border-radius:6px;background:linear-gradient(90deg,#EEF0F6 0%,#F6F7FB 50%,#EEF0F6 100%);background-size:200% 100%;animation:sk 2.4s linear infinite;margin:11px 0}
+@keyframes sk{from{background-position:200% 0}to{background-position:-200% 0}}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--d);background:var(--t);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.group h2 a{color:inherit;text-decoration:none}
+.group h2 a:hover{color:var(--d);text-decoration:underline}
+.group .open{display:inline-block;margin:8px 0 2px 14px;font-weight:650;font-size:.9rem;color:var(--d)}
 @keyframes flash{0%{box-shadow:0 0 0 6px var(--butter)}100%{box-shadow:0 0 0 0 transparent}}
 @media (max-width:520px){.doors{grid-template-columns:1fr;gap:12px}.doors .door{display:grid;grid-template-columns:104px 1fr;column-gap:14px;align-items:center;padding:10px;border-radius:20px}.doors .door .art{grid-row:1/4;border-radius:14px}.doors .door h3{margin:0;font-size:1.1rem}.doors .door p{margin:2px 0 0;font-size:.82rem}.doors .door .n{margin:4px 0 0}}
 </style>
@@ -281,7 +332,7 @@ mark.hit{background:var(--butter-t);box-shadow:0 0 0 3px var(--butter-t);border-
 <div class="notice" role="note">
   <div class="wrap">
     <span><strong>Concept redesign, for discussion.</strong> Not the official City of Watertown website. Links are placeholders.</span>
-    <button type="button" id="openInv">Check that nothing was removed</button>
+    <span class="right"><span class="lvl" id="lvl" title="How deep you are in the site"><i><b></b><b></b><b></b><b></b></i><span id="lvlText">Level 1: Home</span></span><button type="button" id="openInv">Check that nothing was removed</button></span>
   </div>
 </div>
 
@@ -368,7 +419,7 @@ mark.hit{background:var(--butter-t);box-shadow:0 0 0 3px var(--butter-t);border-
       <div class="grid">
         <div><h3>What's Up Watertown</h3><p>The City newsletter, by email.</p><a class="pill" href="#" data-page="Subscribe to What's Up Watertown">Subscribe</a></div>
         <div><h3>Emergency alerts</h3><p>Texts and calls for storms, closures and emergencies.</p><a class="pill ghost" href="#" data-page="Watertown Alerts">Sign up for alerts</a></div>
-        <div><h3>Everything else</h3><p>The mobile app, social media, WCA-TV and podcasts.</p><a class="pill ghost" href="#/t/contact" data-focus="News & media">News and media</a></div>
+        <div><h3>Everything else</h3><p>The mobile app, social media, WCA-TV and podcasts.</p><a class="pill ghost" href="#/t/contact/news-media">News and media</a></div>
       </div>
     </div>
   </section>
@@ -391,6 +442,32 @@ mark.hit{background:var(--butter-t);box-shadow:0 0 0 3px var(--butter-t);border-
     <div class="top-row" id="tTop"></div>
     <div class="groups" id="tGroups"></div>
     <div class="others"><h2>Other topics</h2><div class="list" id="tOthers"></div></div>
+  </div>
+</div>
+
+<!-- ================= LEVEL 3: SECTION ================= -->
+<div id="view-section" hidden>
+  <section class="topic-hero slim"><div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb" id="sCrumb"></nav>
+    <h1 id="sTitle"></h1><p class="lede" id="sLede"></p>
+  </div></section>
+  <div class="wrap sec-layout">
+    <div><ul class="rows" id="sRows"></ul></div>
+    <aside class="side" id="sSide"></aside>
+  </div>
+</div>
+
+<!-- ================= LEVEL 4: PAGE ================= -->
+<div id="view-page" hidden>
+  <section class="topic-hero slim"><div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb" id="pCrumb"></nav>
+    <h1 id="pTitle"></h1><p class="lede" id="pLede"></p>
+    <div id="pStatus"></div>
+    <div class="actions" id="pActions"></div>
+  </div></section>
+  <div class="wrap sec-layout">
+    <article class="doc" id="pBody"></article>
+    <aside class="side" id="pSide"></aside>
   </div>
 </div>
 
@@ -435,7 +512,7 @@ mark.hit{background:var(--butter-t);box-shadow:0 0 0 3px var(--butter-t);border-
   <div class="panel" role="dialog" aria-modal="true" aria-labelledby="invTitle">
     <button class="close" type="button" data-close>Close</button>
     <h2 id="invTitle">Fewer links, nothing lost</h2>
-    <p class="lede">The homepage carries only what most visitors come for. Everything else sits one level down, inside a topic. Select a row to see where it went.</p>
+    <p class="lede">Four levels: Home, then 8 topics, then their sections, then the pages themselves. The homepage carries only what most visitors come for. Select a row to see where it went.</p>
     <div class="stats" id="stats"></div>
     <table class="inv"><thead><tr><th>On today's homepage</th><th>In this concept</th></tr></thead><tbody id="invBody"></tbody></table>
   </div>
@@ -589,7 +666,7 @@ const cv=(c,k)=>`var(--${c}${k?'-'+k:''})`;
 let toastT; function toast(msg){const t=$('#toast');t.innerHTML=msg;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2600);}
 function openPage(name){toast(`Layer 3 would open the <b>${esc(name)}</b> page.`);}
 document.addEventListener('click',e=>{
-  const a=e.target.closest('a[data-page]'); if(a){e.preventDefault();openPage(a.dataset.page);return;}
+  const a=e.target.closest('a[data-page]'); if(a){e.preventDefault();const h=pageHref(a.dataset.page,a.dataset.door,a.dataset.group);if(h)location.hash=h;else openPage(a.dataset.page);return;}
   const b=e.target.closest('a[href="#"]'); if(b){e.preventDefault();}
 });
 
@@ -608,7 +685,7 @@ function hl(name,v){let out=esc(name);v.toLowerCase().trim().split(/\s+/).filter
 const q=$('#q'),res=$('#results');let sel=-1;
 $('#qcount').textContent=SITE_PAGES.length+' pages';
 function render(){const v=q.value,list=search(v);sel=-1;if(!v.trim()){res.classList.remove('on');q.setAttribute('aria-expanded','false');return;}
-  res.innerHTML=list.length?list.map((u,i)=>{const h=u.homes[0];return `<a href="#/t/${h.door.id}?p=${encodeURIComponent(u.name)}" role="option" id="opt${i}"><span>${hl(u.name,v)}</span><span class="path">${esc(h.door.name)} › ${esc(h.group)}</span></a>`;}).join(''):`<div class="empty">No page matches “${esc(v)}”. Try a shorter word, or call 311 at 617-972-6486.</div>`;
+  res.innerHTML=list.length?list.map((u,i)=>{const h=u.homes[0];return `<a href="${pageHref(u.name)}" role="option" id="opt${i}"><span>${hl(u.name,v)}</span><span class="path">${esc(h.door.name)} › ${esc(h.group)}</span></a>`;}).join(''):`<div class="empty">No page matches “${esc(v)}”. Try a shorter word, or call 311 at 617-972-6486.</div>`;
   res.classList.add('on');q.setAttribute('aria-expanded','true');}
 q.addEventListener('input',render);
 q.addEventListener('keydown',e=>{const o=[...res.querySelectorAll('a')];if(!o.length)return;if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,o.length-1);}else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);}else if(e.key==='Enter'&&sel>=0){e.preventDefault();location.hash=o[sel].getAttribute('href');return;}else if(e.key==='Escape'){res.classList.remove('on');return;}else return;o.forEach((x,i)=>x.setAttribute('aria-selected',i===sel));o[sel].scrollIntoView({block:'nearest'});});
@@ -632,9 +709,9 @@ function showTopic(id,focus){
   const d=DOORS.find(x=>x.id===id); if(!d) return go('#/');
   const v=$('#view-topic'); v.style.setProperty('--t',cv(d.color,'t')); v.style.setProperty('--d',cv(d.color,'d')); v.style.setProperty('--c',cv(d.color));
   $('#tCrumb').textContent=d.name; $('#tTitle').textContent=d.name; $('#tLede').textContent=d.lede; $('#tArt').innerHTML=ART[d.art]||'';
-  $('#tTop').innerHTML=`<span class="lbl">Most used</span>`+d.top.map(n=>`<a class="chip" href="#" data-page="${esc(n)}">${esc(n)}</a>`).join('');
-  $('#tGroups').innerHTML=d.groups.map(([g,items])=>{const lim=7;const li=items.map((n,i)=>`<li${i>=lim?' class="extra" hidden':''}><a href="#" data-page="${esc(n)}">${esc(n)}</a></li>`).join('');
-    return `<section class="group" data-g="${esc(g)}"><h2>${esc(g)} <small>${items.length}</small></h2><ul>${li}</ul>${items.length>lim?`<button class="more" type="button">Show all ${items.length}</button>`:''}</section>`;}).join('');
+  $('#tTop').innerHTML=`<span class="lbl">Most used</span>`+d.top.map(n=>`<a class="chip" href="#" data-page="${esc(n)}" data-door="${d.id}">${esc(n)}</a>`).join('');
+  $('#tGroups').innerHTML=d.groups.map(([g,items])=>{const lim=7;const li=items.map((n,i)=>`<li${i>=lim?' class="extra" hidden':''}><a href="#" data-page="${esc(n)}" data-door="${d.id}" data-group="${esc(g)}">${esc(n)}</a></li>`).join('');
+    return `<section class="group" data-g="${esc(g)}"><h2><a href="#/t/${d.id}/${slug(g)}">${esc(g)}</a> <small>${items.length}</small></h2><ul>${li}</ul>${items.length>lim?`<button class="more" type="button">Show all ${items.length}</button>`:''}<a class="open" href="#/t/${d.id}/${slug(g)}">Open section</a></section>`;}).join('');
   $$('#tGroups .more').forEach(b=>b.onclick=()=>{b.closest('.group').querySelectorAll('.extra').forEach(x=>x.hidden=false);b.remove();});
   $('#tOthers').innerHTML=DOORS.filter(x=>x!==d).map(x=>`<a class="chip" href="#/t/${x.id}" style="--t:${cv(x.color,'t')};--c:${cv(x.color)}">${esc(x.name)}</a>`).join('')+`<a class="chip" href="#/all" style="--t:var(--wash);--c:var(--ink-3)">All pages A to Z</a>`;
   const f=$('#tFilter'); f.value=''; $('#tCount').textContent=doorCount(d)+' pages';
@@ -648,6 +725,113 @@ function showTopic(id,focus){
     if(target){setTimeout(()=>{target.scrollIntoView({block:'center'});(a?a.parentElement:g).classList.add('flashrow');},60);}
   }
 }
+
+/* =================================================================
+   LEVELS 3 + 4
+   ================================================================= */
+function slug(s){return s.toLowerCase().replace(/&/g,' ').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+const BYSLUG=new Map(); ALL.forEach(u=>BYSLUG.set(slug(u.name),u));
+const chev='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+function pageHref(name,doorId,group){const u=UNIQUE.get(key(name)); if(!u||!u.homes.length) return null;
+  let h=u.homes.find(x=>x.door.id===doorId&&(!group||x.group===group))||u.homes.find(x=>x.door.id===doorId)||u.homes[0];
+  return `#/t/${h.door.id}/${slug(h.group)}/${slug(u.name)}`;}
+function crumb(parts){return `<a href="#/">Home</a>`+parts.map(([t,h])=>`<span aria-hidden="true">/</span>`+(h?`<a href="${h}">${esc(t)}</a>`:`<span>${esc(t)}</span>`)).join('');}
+function paint(view,d){const v=$('#view-'+view);v.style.setProperty('--t',cv(d.color,'t'));v.style.setProperty('--d',cv(d.color,'d'));v.style.setProperty('--c',cv(d.color));}
+const CONTACT311={name:'311 Service Center',lines:['City Hall, 149 Main Street'],phone:'Call 311, or call or text 617-458-8311',email:'311@watertown-ma.gov',hours:'Mon–Fri 8:30 am to 5:00 pm, Tuesdays until 7:00 pm'};
+function contactCard(c){c=c||CONTACT311;return `<div class="side-card"><h3>${esc(c.name)}</h3><dl>${c.lines.map(l=>`<dt>Where</dt><dd>${esc(l)}</dd>`).join('')}<dt>Phone</dt><dd>${esc(c.phone)}</dd><dt>Email</dt><dd><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></dd>${c.hours?`<dt>Hours</dt><dd>${esc(c.hours)}</dd>`:''}</dl></div>`;}
+const INTRO={
+ 'Pay a bill':'Every bill you can pay the City online, in one list.','Licenses & certificates':'Vital records, marriage and partnership paperwork, and pet licenses.','Permits & applications':'Permits and applications handled across City departments.','Tax help':'Help with property and excise taxes, and the offices that handle them.','Jobs & records':'Working for the City, and asking for public records.',
+ 'Trash & recycling':'Pickup, recycling, compost and safe disposal of everything else.','Snow & weather':'Storm updates, the parking ban, shoveling rules and staying safe.','Parking':'Rules, meters, permits, tickets and the people who handle them.','Getting around':'Transit, the Connector shuttle, biking, walking and planning.','Report a problem':'Tell the City about a problem, or find who fixes it.',
+ 'Property':'Look up a property, its permits and its assessment.','Building & zoning':'Building permits, inspections, planning and zoning boards.','Utilities & energy':'Water, sewer, electricity choice and climate resilience.','Housing':'Housing authority, partnerships, the trust and home repair help.','Maps':'City maps, GIS, census and street listings.',
+ 'Parks & recreation':'Parks, programs, the pool, the rink and the dog park.','Library & learning':'The library, the schools and local learning.','Events & venues':'Calendars, markets, concerts and places to meet.','Arts & culture':'The Cultural District, the Cultural Council and public art.','Visiting & history':'Visitor guides, cemeteries and Watertown history.',
+ 'Health':'Public health, the Board of Health and safe disposal.','Help & services':'Human services, food help and support programs.','Seniors':'Senior services, the Senior Center and the Council on Aging.','Youth, access & rights':'Youth, disability access and human rights.','Police, fire & emergencies':'Reporting emergencies, alerts, police, fire and animal control.',
+ 'Meetings':'Agendas, minutes, notices, calendars and recordings.','Leadership':'The City Council, City Manager and other officials.','Elections':'Voting, elections and precinct maps.','Laws, budget & reports':'City code, the charter, budgets and reports.','City projects':'Major building and street projects.','Get involved':'Ways to take part in City decisions.','All boards & commissions':'Every board, committee and commission.',
+ 'Start & run a business':'Certificates, permits and help for local businesses.','Sell to the City':'Bids and procurement.','Permits, parking & zoning':'Permits, parking passes and zoning for businesses.',
+ 'Get help':'The fastest ways to reach the City.','Departments':'Every City department.','Directories & hours':'Who to call, staff directories and hours.','News & media':'Newsletters, alerts, social media and WCA-TV.','Nearby services':'State and federal offices near Watertown.','This website':'Help, search and policies for this site.'
+};
+function showSection(doorId,gslug){
+  const d=DOORS.find(x=>x.id===doorId); if(!d) return go('#/'); const gi=d.groups.findIndex(([g])=>slug(g)===gslug); if(gi<0) return go('#/t/'+doorId);
+  const [g,items]=d.groups[gi]; paint('section',d);
+  $('#sCrumb').innerHTML=crumb([[d.name,'#/t/'+d.id],[g]]); $('#sTitle').textContent=g; $('#sLede').textContent=INTRO[g]||'';
+  const tops=items.filter(n=>d.top.includes(n)), rest=items.filter(n=>!d.top.includes(n));
+  const row=(n,top)=>`<li${top?' class="top"':''}><a href="${pageHref(n,d.id,g)}"><span>${esc(n)}${FEAT[n]?'<small>Full page in this mockup</small>':top?'<small>Most used</small>':''}</span>${chev}</a></li>`;
+  $('#sRows').innerHTML=tops.map(n=>row(n,true)).join('')+rest.map(n=>row(n,false)).join('');
+  $('#sSide').innerHTML=`<div class="side-card"><h3>Sections in ${esc(d.name)}</h3><ul>${d.groups.map(([x])=>`<li><a href="#/t/${d.id}/${slug(x)}"${x===g?' aria-current="page"':''}>${esc(x)}</a></li>`).join('')}</ul></div>`+contactCard();
+  show('section');
+}
+function showPage(doorId,gslug,pslug){
+  const d=DOORS.find(x=>x.id===doorId), u=BYSLUG.get(pslug); if(!d||!u) return go('#/');
+  const grp=d.groups.find(([g])=>slug(g)===gslug)||d.groups.find(([,it])=>it.some(n=>key(n)===key(u.name))); const g=grp[0];
+  paint('page',d); const f=FEAT[u.name];
+  $('#pCrumb').innerHTML=crumb([[d.name,'#/t/'+d.id],[g,`#/t/${d.id}/${slug(g)}`],[u.name]]); $('#pTitle').textContent=u.name;
+  const also=u.homes.filter(h=>!(h.door===d&&h.group===g));
+  const sibs=grp[1].filter(n=>key(n)!==key(u.name)).slice(0,8);
+  let side=`<div class="side-card"><h3>More in ${esc(g)}</h3><ul>${sibs.map(n=>`<li><a href="${pageHref(n,d.id,g)}">${esc(n)}</a></li>`).join('')}</ul><p style="margin-top:8px"><a href="#/t/${d.id}/${slug(g)}">All of ${esc(g)}</a></p></div>`;
+  if(also.length) side+=`<div class="side-card plain"><h3>Also found under</h3><ul>${also.map(h=>`<li><a href="#/t/${h.door.id}/${slug(h.group)}">${esc(h.door.name)} › ${esc(h.group)}</a></li>`).join('')}</ul></div>`;
+  if(f){
+    $('#pLede').textContent=f.lede;
+    $('#pStatus').innerHTML=f.status?`<div class="status-banner"><i></i><span>${esc(f.status)}</span></div>`:'';
+    $('#pActions').innerHTML=f.actions.map((a,i)=>`<a class="btn${i?' ghost':''}" href="#" data-act="${esc(a)}">${esc(a)}</a>`).join('');
+    const item=x=>typeof x==='string'?`<li>${esc(x)}</li>`:`<li><a href="${pageHref(x.link,d.id)}">${esc(x.link)}</a></li>`;
+    $('#pBody').innerHTML=`<div class="glance">${f.glance.map(([k,v])=>`<div><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('')}</div>`+f.sections.map(([h,list])=>`<h2>${esc(h)}</h2><ul>${list.map(item).join('')}</ul>`).join('')+`<p class="source">Content paraphrased from today's watertown-ma.gov (${esc(f.src)}), December 2026. In a real build the department keeps this page up to date.</p>`;
+    side=contactCard(f.contact)+side;
+  }else{
+    $('#pLede').textContent=`This is where the “${u.name}” page would sit in the redesign.`;
+    $('#pStatus').innerHTML=''; $('#pActions').innerHTML='';
+    const feats=Object.keys(FEAT).filter(n=>!FEAT[n].alias);
+    $('#pBody').innerHTML=`<div class="template-note">Its content would move over from today's site into this same layout: a short summary, the main action, the key facts at a glance, then details. Six pages are filled in with real content to show it: ${feats.map(n=>`<a href="${pageHref(n)}">${esc(n)}</a>`).join(', ')}.</div>`+
+      ['What it is','How to do it','Fees, dates and rules'].map((h,i)=>`<div class="sk-h" style="width:${[30,36,44][i]}%"></div>`+[92,86,70,96,58].slice(0,3+i%3).map(w=>`<div class="sk" style="width:${w}%"></div>`).join('')).join('');
+    side=contactCard()+side;
+  }
+  $('#pSide').innerHTML=side;
+  $$('#pActions [data-act]').forEach(a=>a.onclick=e=>{e.preventDefault();toast(`“${esc(a.dataset.act)}” would open the City's live system here.`);});
+  show('page');
+}
+
+/* ---------- Featured pages: real content, paraphrased from watertown-ma.gov (Dec 2026) ---------- */
+const TRASH={lede:'Trash goes out every week and recycling every other week, on the same day. Here is what to put out, when, and where everything else goes.',
+ actions:['Find my pickup day and week','2026 collection calendar (PDF)','Get pickup reminders'],
+ glance:[['Trash','Every week, in bags'],['Recycling','Every other week (A or B week), loose, never bagged'],['Holidays','A legal holiday pushes pickup back one day'],['Questions','311, or Public Works at 617-972-6420']],
+ sections:[['Putting your bins out',['Set trash and recycling at the end of your driveway, clear of parked cars.','Bag all trash. Do not bag recycling.','Everything has to fit inside the containers, so flatten boxes.','Anything extra is up to you to handle.']],
+  ['A week or B week?',['Recycling alternates weeks. Look up your address on the City’s property map to see whether you are on A or B week.']],
+  ['Yard waste',['Use paper yard-waste bags, or put it loose in a container. No plastic bags.','Collection weeks are marked with a leaf on the 2026 calendar.']],
+  ['Recycle Center',['Open Tuesday, Friday and Saturday, 9:00 am to 4:00 pm.','For Watertown residents only, with ID. No businesses.','Also takes food scraps for compost (no bags), and mercury and fluorescent bulbs.']],
+  ['Special items',['Appliances such as air conditioners, washers, dryers and refrigerators (“white goods”) have their own pickup.','Mattresses are scheduled and paid for through HandUp.','Textiles: free pickup through Helpsy, or drop-off at the Recycle Center.','Curbside compost through Black Earth Compost.',{link:'Household Hazardous Waste Information'},{link:'Composting Information'}]]],
+ contact:{name:'Department of Public Works',lines:['124 Orchard Street'],phone:'617-972-6420',email:'recycle@watertown-ma.gov',hours:'Mon–Fri 7:00 am to 3:30 pm'},
+ src:'Trash and Recycling, Trash and Recycling Guide and Recycle Center pages'};
+const PARKBAN={lede:'Each winter the City bans overnight parking on its streets. In a declared snow emergency, no street parking is allowed at any hour.',
+ status:'This season’s start and end dates go here, kept current by staff, with the same notice sent by text alert.',
+ actions:['Get parking ban alerts','Map of free winter parking'],
+ glance:[['Overnight ban','No car on the street for more than 1 hour between 1 am and 6 am'],['Snow emergency','No street parking at all. Cars may be towed.'],['Free parking','Municipal and school lots; meters are free while the ban is on'],['Where dates are posted','Here, on the Police Department site and on social media']],
+ sections:[['Where to park instead',['Parker Annex municipal lot, 124 Watertown Street: 89 spaces and 4 accessible.','Watertown Middle School, 68 Waverly Avenue.','Watertown High School temporary site, 27 Westminster Avenue. Cars must be off school property by 6 am.','In a snow emergency, a car can stay in the same lot space, free, until it ends.']],
+  ['Shoveling',['Property owners must clear snow and ice from their sidewalks within 24 hours after the snow stops.',{link:'Residential Snow & Ice Removal Ordinance FAQs'},{link:'Snow and Winter Storm Updates'}]]],
+ src:'Winter Parking Ban Information, Parking FAQs and Snow and Winter Storm Updates pages'};
+const PETS={lede:'Every dog and cat in Watertown needs a license. Licenses follow the calendar year and expire on December 31.',
+ actions:['License or renew online','Mail-in form'],
+ glance:[['Valid','January 1 to December 31'],['Spayed or neutered','$10 a year ($5 if the owner is 60 or older)'],['Not spayed or neutered','$35 a year ($30 if the owner is 60 or older)'],['Run by','PetData, for the City']],
+ sections:[['How to license',['The City licenses pets through PetData, which mails renewal notices.','Renew online, or mail your paperwork with a check or money order made out to “City of Watertown”. No cash.','Mail to Watertown Animal Licensing, c/o PetData, PO Box 141929, Irving, TX 75014-1929.']],
+  ['Dog rules and dog parks',['Dogs must be leashed on any public way.','Filippello Park on Grove Street has fenced off-leash areas for all dogs and for small dogs.','Dogs in a dog park must wear a current license.',{link:'Dog Park'}]]],
+ src:'Pet License and Responsible Pet Ownership pages, and PetData’s Watertown fee page'};
+const VITAL={lede:'Get certified copies of Watertown birth, death and marriage records from the City Clerk.',
+ actions:['Order a copy online','Mail-in request form (PDF)'],
+ glance:[['Records','Birth, death and marriage'],['Ways to order','In person, online or by mail'],['Where','City Clerk, City Hall, 149 Main Street'],['Not a Watertown record?','The state Registry of Vital Records']],
+ sections:[['Ordering a copy',['Visit the City Clerk’s office during City Hall hours.','Or order online, or mail in the request form.',{link:'Pay Birth Certificates'},{link:'Pay Death Certificates'},{link:'Pay Marriage Certificates'}]],
+  ['If Watertown does not have the record',['The state Registry of Vital Records and Statistics, 150 Mount Vernon Street, Dorchester, can tell you where it is held: 617-740-2600.']]],
+ contact:{name:'City Clerk',lines:['City Hall, 149 Main Street'],phone:'617-972-6486',email:'311@watertown-ma.gov',hours:'City Hall hours'},
+ src:'Vital Records and Certified Copies pages'};
+const S311={lede:'One number for non-emergency questions and service requests, from potholes to missed pickups.',
+ actions:['Report an issue','Get the Watertown app','Text 311'],
+ glance:[['Call','311 from inside Watertown'],['Call or text','617-458-8311'],['Email','311@watertown-ma.gov'],['Staffed','Mon–Fri 8:30 am to 5:00 pm, Tuesdays until 7:00 pm']],
+ sections:[['What 311 handles',['Non-emergency service requests and questions about City services.','Report issues any time, day or night, online or in the Watertown app.',{link:'SeeClickFix'},{link:'Watertown Mobile App'}]],['Emergencies',['For an emergency, call 911.',{link:'How to Report an Emergency'}]]],
+ src:'311 Service Center and Report It pages'};
+const PAY={lede:'Pay City bills online by credit card or electronic check.',
+ actions:['Pay a bill','Sign up for e-billing'],
+ glance:[['Accepted','Credit card or electronic check'],['E-check fee','$0.50, charged by the payment service'],['Paid-tax statements','Email treascoll@watertown-ma.gov'],['Run by','Treasurer / Collector']],
+ sections:[['What you can pay',['Pay Real Estate Taxes','Pay Personal Property Taxes','Pay Motor Vehicle Excise Tax','Pay Boat Excise Tax','Pay Water & Sewer Bills','Pay Parking Tickets','Pay Trash/Recycle Tote','Pay Recreation Programs','Pay Inspectional Services Permit Fees','Pay Birth Certificates','Pay Death Certificates','Pay Marriage Certificates','Pay Burial Permit','Pay Pet Licenses'].map(n=>({link:n}))],
+  ['E-billing',['Taxpayers can sign up to get bills by email.']]],
+ contact:{name:'Treasurer / Collector',lines:['City Hall, 149 Main Street'],phone:'617-972-6486',email:'treascoll@watertown-ma.gov',hours:'City Hall hours'},
+ src:'Online Payments and Treasurer / Collector pages'};
+const FEAT={'Trash and Recycling Information':TRASH,'Winter Parking Ban Information':PARKBAN,'Winter Parking Ban':{...PARKBAN,alias:1},'Dog & Cat Licenses':PETS,'Pay Pet Licenses':{...PETS,alias:1},'Vital Records':VITAL,'311 Service Center':S311,'Online Payments':PAY};
 
 /* ---------- All pages view ---------- */
 function dirView(v){
@@ -665,11 +849,14 @@ $$('.dir-tabs button').forEach(b=>b.onclick=()=>dirView(b.dataset.view));
 $('#allLede').textContent=`All ${SITE_PAGES.length} pages, A to Z. Today's site lists them ${OLD.length} times across its menus. The old menu structure is kept here for reference.`;
 
 /* ---------- Router ---------- */
-function show(which){['home','topic','all'].forEach(k=>$('#view-'+k).hidden=k!==which);}
+function show(which){['home','topic','section','page','all'].forEach(k=>$('#view-'+k).hidden=k!==which);const L={home:1,topic:2,all:2,section:3,page:4}[which];const N={1:'Home',2:'Topic',3:'Section',4:'Page'}[L];$$('#lvl i b').forEach((b,i)=>b.classList.toggle('on',i<L));$('#lvlText').textContent=`Level ${L}: ${N}`;}
 function go(h){location.hash=h;}
 function route(){
   const h=location.hash;
-  if(h.startsWith('#/t/')){const [id,qs]=h.slice(4).split('?');const p=qs&&new URLSearchParams(qs).get('p');window.scrollTo({top:0});showTopic(id,p);return;}
+  if(h.startsWith('#/t/')){const [path,qs]=h.slice(4).split('?');const parts=path.split('/').filter(Boolean);const p=qs&&new URLSearchParams(qs).get('p');window.scrollTo({top:0});
+    if(parts.length>=3) return showPage(parts[0],parts[1],parts[2]);
+    if(parts.length===2) return showSection(parts[0],parts[1]);
+    showTopic(parts[0],p);return;}
   if(h.startsWith('#/all')){window.scrollTo({top:0});show('all');dirView('az');return;}
   show('home');
   if(h==='#/' ) window.scrollTo({top:0});
@@ -690,17 +877,17 @@ const INV=[
  ["News: 4 stories and View All News","Newest 3 on home; the rest under All news","#news"],
  ["Calendar and Agendas tabs, plus 4 calendar links","Coming up on home; calendar, iCal, agenda signup and notices in Meetings & government","#meetings"],
  ["Banner: Subscribe to What's Up Watertown","Stay informed","#inform"],
- ["Facebook, Instagram, LinkedIn","Contact & departments › News & media","#/t/contact?p=News%20%26%20media"],
+ ["Facebook, Instagram, LinkedIn","Contact & departments › News & media","#/t/contact/news-media"],
  ["City Hall address, phone, 311 email, hours link","City Hall strip with live open/closed status, plus footer hours","#today"],
- ["Staff Directory","Contact & departments › Directories & hours","#/t/contact?p=Staff%20Directory"],
- ["Quick links: City Manager, City Council, WCATV, City Charter, News & Announcements, Home","Meetings & government, and Contact & departments","#/t/gov?p=Leadership"],
- ["Helpful links: Disclaimer & Accessibility, Privacy Policy, Org Chart, Website Help, Calendar, Sitemap","Footer (accessibility, privacy, all pages); the rest in Contact & departments › This website","#/t/contact?p=This%20website"],
+ ["Staff Directory","Contact & departments › Directories & hours","#/t/contact/directories-hours/staff-directory"],
+ ["Quick links: City Manager, City Council, WCATV, City Charter, News & Announcements, Home","Meetings & government, and Contact & departments","#/t/gov/leadership"],
+ ["Helpful links: Disclaimer & Accessibility, Privacy Policy, Org Chart, Website Help, Calendar, Sitemap","Footer (accessibility, privacy, all pages); the rest in Contact & departments › This website","#/t/contact/this-website"],
  ["Footer: Government Websites by CivicPlus","Footer note","#footer"]
 ];
 function homeLinkCount(){const scope=[$('header.site'),$('#view-home'),$('#footer')];return scope.reduce((n,el)=>n+el.querySelectorAll('a[href]').length,0);}
 function fillInv(){
   const placed=ALL.filter(u=>u.homes.length).length;
-  $('#stats').innerHTML=`<div style="--t:var(--peach-t)"><b>112 → ${homeLinkCount()}</b><span>links on the homepage (today 69 are visible without opening menus)</span></div><div style="--t:var(--sage-t)"><b>${placed} / ${ALL.length}</b><span>pages and links reachable within 2 clicks</span></div><div style="--t:var(--sky-t)"><b>${OLD.length} → ${SITE_PAGES.length}</b><span>menu entries today vs. distinct pages</span></div>`;
+  $('#stats').innerHTML=`<div style="--t:var(--peach-t)"><b>112 → ${homeLinkCount()}</b><span>links on the homepage (today 69 are visible without opening menus)</span></div><div style="--t:var(--sage-t)"><b>${placed} / ${ALL.length}</b><span>pages reachable in 3 clicks: topic, section, page</span></div><div style="--t:var(--sky-t)"><b>${OLD.length} → ${SITE_PAGES.length}</b><span>menu entries today vs. distinct pages</span></div>`;
   $('#invBody').innerHTML=INV.map(r=>`<tr><td>${esc(r[0])}</td><td><a href="${r[2]}" data-jump>${esc(r[1])}</a></td></tr>`).join('');
   $$('[data-jump]').forEach(a=>a.onclick=e=>{e.preventDefault();closeInv();const h=a.getAttribute('href');
     if(h.startsWith('#/')){location.hash=h;return;}

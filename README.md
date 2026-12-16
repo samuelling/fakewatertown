@@ -6,7 +6,8 @@ Live at **https://linglab.org/fakewatertown/**
 
 ## What it shows
 
-- **Two levels deep.** The homepage keeps about 44 links (today's has 112). Eight topic pages hold everything else, so all 265 pages on the current site are within two clicks.
+- **Four levels deep: Home → Topic → Section → Page.** The homepage keeps about 44 links (today's has 112). Eight topics split into 44 sections, which hold all 265 pages on the current site. A meter in the top bar shows which level you're on.
+- **Page template.** Six high-traffic pages (Trash and Recycling, Winter Parking Ban, Dog & Cat Licenses, Vital Records, 311, Online Payments) are filled in with content paraphrased from the current site; every other page shows the same layout as a placeholder.
 - **Nothing removed.** The "Check that nothing was removed" button maps every block on today's homepage to its new place and counts the pages.
 - **Search across every page**, with everyday words ("trash day", "parking ticket").
 - **A living illustration** of Watertown on the Charles that follows the real season and time of day (with preview buttons).
