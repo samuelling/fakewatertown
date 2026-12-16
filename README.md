@@ -6,7 +6,7 @@ Live at **https://linglab.org/fakewatertown/**
 
 ## What it shows
 
-- **Four levels deep: Home → Topic → Section → Page.** The homepage keeps about 44 links (today's has 112). Eight topics split into 44 sections, which hold all 265 pages on the current site. A meter in the top bar shows which level you're on.
+- **Four levels deep: Home → Topic → Section → Page.** The homepage keeps about 44 links (today's has 112). Eight topics split into 41 sections, which hold all 265 pages on the current site. A meter in the top bar shows which level you're on.
 - **Page template.** Six high-traffic pages (Trash and Recycling, Winter Parking Ban, Dog & Cat Licenses, Vital Records, 311, Online Payments) are filled in with content paraphrased from the current site; every other page shows the same layout as a placeholder.
 - **Nothing removed.** The "Check that nothing was removed" button maps every block on today's homepage to its new place and counts the pages.
 - **Search across every page**, with everyday words ("trash day", "parking ticket").
